@@ -1,6 +1,6 @@
 Things to remember when using Windows.
 
-# Wezterm
+## Wezterm
 
 Set default program as `fish` in WSL
 
